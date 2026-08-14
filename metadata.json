@@ -1,0 +1,6 @@
+{
+  "name": "Amaliy Ishlarim",
+  "description": "Lokal ishlaydigan amaliy topshiriqlar va vazifalar boshqaruv tizimi. Barcha ma'lumotlar brauzer localStorage'da xavfsiz saqlanadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
